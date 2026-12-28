@@ -1,0 +1,38 @@
+[
+  {
+    "method": "ML",
+    "potential_V": -0.5,
+    "file": "02_ase_application/results/pmf/ML/U-0.5/pmf_prode.data",
+    "origin": "server_project/umbrella/re-0.5/pmf_prode.data"
+  },
+  {
+    "method": "ML",
+    "potential_V": -1.0,
+    "file": "02_ase_application/results/pmf/ML/U-1/pmf_prode.data",
+    "origin": "server_project/umbrella/re-1/pmf_prode.data"
+  },
+  {
+    "method": "ML",
+    "potential_V": -1.5,
+    "file": "02_ase_application/results/pmf/ML/U-1.5/pmf_prode.data",
+    "origin": "server_project/umbrella/re-1.5/pmf_prode.data"
+  },
+  {
+    "method": "ML",
+    "potential_V": -2.0,
+    "file": "02_ase_application/results/pmf/ML/U-2/pmf_prode.data",
+    "origin": "server_project/umbrella/re-2/pmf_prode.data"
+  },
+  {
+    "method": "DFT",
+    "potential_V": -1.0,
+    "file": "02_ase_application/results/pmf/DFT/U-1/pmf_prode.data",
+    "origin": "server_project/DFT/-1/pmf_prode.data"
+  },
+  {
+    "method": "DFT",
+    "potential_V": -1.5,
+    "file": "02_ase_application/results/pmf/DFT/U-1.5/pmf_prode.data",
+    "origin": "server_project/DFT/re-1.5/pmf_prode.data"
+  }
+]

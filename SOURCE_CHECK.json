@@ -1,0 +1,8 @@
+{
+  "01_training\\common\\alphanet_eq.py": "identical numerical source; type-only imports adapted",
+  "01_training\\common\\wrapper.py": "identical numerical source; type-only imports adapted",
+  "01_training\\common\\graph.py": "identical numerical source; type-only imports adapted",
+  "02_ase_application\\model\\alphanet_eq.py": "identical numerical source; type-only imports adapted",
+  "02_ase_application\\model\\wrapper.py": "identical numerical source; type-only imports adapted",
+  "02_ase_application\\model\\graph.py": "identical numerical source; type-only imports adapted"
+}

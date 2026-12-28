@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+runs/
+01_training/data/custom/processed/
+01_training/data/custom/pre_transform.pt
+01_training/data/custom/pre_filter.pt

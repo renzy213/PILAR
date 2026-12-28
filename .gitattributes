@@ -1,0 +1,2 @@
+*.ckpt filter=lfs diff=lfs merge=lfs -text
+01_training/data/custom/raw/*.xyz filter=lfs diff=lfs merge=lfs -text
